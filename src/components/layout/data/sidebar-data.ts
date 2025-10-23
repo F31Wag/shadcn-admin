@@ -22,7 +22,7 @@ import {
   Command,
   GalleryVerticalEnd,
 } from 'lucide-react'
-import { ClerkLogo } from '@/assets/clerk-logo'
+import { IconBrandSupabase } from '@tabler/icons-react'
 import { type SidebarData } from '../types'
 
 export const sidebarData: SidebarData = {
@@ -79,20 +79,20 @@ export const sidebarData: SidebarData = {
           icon: Users,
         },
         {
-          title: 'Secured by Clerk',
-          icon: ClerkLogo,
+          title: 'Supabase Auth',
+          icon: IconBrandSupabase,
           items: [
             {
               title: 'Sign In',
-              url: '/clerk/sign-in',
+              url: '/supabase/sign-in',
             },
             {
               title: 'Sign Up',
-              url: '/clerk/sign-up',
+              url: '/supabase/sign-up',
             },
             {
               title: 'User Management',
-              url: '/clerk/user-management',
+              url: '/supabase/user-management',
             },
           ],
         },
