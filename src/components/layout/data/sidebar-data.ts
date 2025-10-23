@@ -21,6 +21,9 @@ import {
   AudioWaveform,
   Command,
   GalleryVerticalEnd,
+  Sparkles,
+  Network,
+  Server,
 } from 'lucide-react'
 import { IconBrandSupabase } from '@tabler/icons-react'
 import { type SidebarData } from '../types'
@@ -50,6 +53,31 @@ export const sidebarData: SidebarData = {
   ],
   navGroups: [
     {
+      title: 'AI Features',
+      items: [
+        {
+          title: 'Chat',
+          url: '/chats',
+          icon: MessagesSquare,
+        },
+        {
+          title: 'UI Generator',
+          url: '/ui-gen',
+          icon: Sparkles,
+        },
+        {
+          title: 'Workflows',
+          url: '/workflows',
+          icon: Network,
+        },
+        {
+          title: 'MCP Servers',
+          url: '/mcp-servers',
+          icon: Server,
+        },
+      ],
+    },
+    {
       title: 'General',
       items: [
         {
@@ -66,12 +94,6 @@ export const sidebarData: SidebarData = {
           title: 'Apps',
           url: '/apps',
           icon: Package,
-        },
-        {
-          title: 'Chats',
-          url: '/chats',
-          badge: '3',
-          icon: MessagesSquare,
         },
         {
           title: 'Users',
