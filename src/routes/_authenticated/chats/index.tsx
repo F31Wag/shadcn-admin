@@ -1,6 +1,14 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { Chats } from '@/features/chats'
+import { ChatInterface } from '@/features/chat/components/chat-interface'
 
 export const Route = createFileRoute('/_authenticated/chats/')({
-  component: Chats,
+  component: ChatPage,
 })
+
+function ChatPage() {
+  return (
+    <div className='h-full p-6'>
+      <ChatInterface />
+    </div>
+  )
+}
